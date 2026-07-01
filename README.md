@@ -4,9 +4,15 @@ Space Care Check-In is a local-first wellness support app built as a PWA and iOS
 
 This public repository is a portfolio case study. The private production repository, secrets, environment files, App Store credentials, and generated native project internals are intentionally not included.
 
-## Screenshot
+## Screenshots
 
-![Space Care Check-In preview](screenshots/space-care-preview.png)
+| Dashboard | Mood journal |
+| --- | --- |
+| ![Space Care dashboard](screenshots/01-dashboard.png) | ![Daily Mood Journal](screenshots/02-mood-journal.png) |
+
+| Care Chatbox | Stress estimator |
+| --- | --- |
+| ![Care Chatbox](screenshots/03-care-chatbox.png) | ![Cortisol Level Estimator](screenshots/04-stress-estimator.png) |
 
 ## Tech Stack
 
@@ -38,4 +44,3 @@ The `snippets/` folder contains representative examples only. These examples are
 ## Why This Matters
 
 This project shows product thinking around privacy, wellness UX, offline/local behavior, and mobile packaging without requiring a full backend.
-
