@@ -4,6 +4,20 @@ Space Care Check-In is a local-first wellness support app built as a PWA and iOS
 
 This public repository is a portfolio case study. The private production repository, secrets, environment files, App Store credentials, and generated native project internals are intentionally not included.
 
+## Links / Status
+
+- **Live demo:** Not public yet; the public proof here is the screenshot set, architecture notes, and safe snippets.
+- **Demo video:** Not published yet; a short walkthrough is the next proof item to add.
+- **TestFlight/App Store:** Not publicly listed; iOS/TestFlight readiness is documented as part of the case study.
+- **Repo highlights:** [highlights](highlights), [screenshots](screenshots), [architecture notes](docs/architecture.md), [safe snippets](snippets)
+
+## What To Look At First (5 Minutes)
+
+1. Review the four screenshots below to understand the check-in and wellness-support flow.
+2. Open [highlights/README.md](highlights/README.md) for the quick hiring-manager view.
+3. Skim [docs/architecture.md](docs/architecture.md) for the local-first privacy model.
+4. Check [snippets/local-wellness-entry.js](snippets/local-wellness-entry.js) for a safe representative code sample.
+
 ## Screenshots
 
 | Dashboard | Mood journal |
